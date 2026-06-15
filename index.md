@@ -108,41 +108,41 @@ where $k = 2M$ ($M$ amplitudes and $M$ time constants), $n$ is the number of lag
 :label: supp-fig-1
 :align: center
 :alt: Methodological comparison of autocorrelation estimators
-```
- 
+
 **Supplementary Figure 1: Methodological comparison of autocorrelation estimators for a representative neuron.** Results shown for an example neuron (Session 41431f53, Cluster 266) to illustrate the sensitivity of autocorrelation estimates to methodological choices. **(A)** Sensitivity to binning resolution: binned ACF estimates vary substantially depending on bin size (5 ms, 20 ms, 50 ms bins), while iSTTC (unbinned) provides a consistent estimate independent of bin size. **(B)** Continuous vs. epoched bias: iSTTC on the continuous spike train yields a higher and more slowly decaying autocorrelation than PearsonR on 1s epoched trials, illustrating that trial-based epoching can introduce a downward bias. These examples motivate the use of iSTTC for timescale estimation; systematic validation across the full population is provided in [Supplementary Figure 4](#supp-fig-4).
+```
  
 ```{figure} figures/figure_s2.png
 :label: supp-fig-2
 :align: center
 :alt: Pipeline for estimating intrinsic neural timescales using iSTTC
-```
- 
+
 **Supplementary Figure 2: Pipeline for estimating intrinsic neural timescales using iSTTC.** Raw spike times from spontaneous activity recordings (5–10 min, ≥100 spikes) are processed in five steps: (1) spike train input; (2) iSTTC autocorrelation, computed by generating shifted copies of each spike train at successive lags (lag shift = 5 ms, 600–1200 lags) and applying the STTC formula to produce an autocorrelation curve; (3) multi-exponential fitting with $M$ = 1–4 components; (4) BIC model selection, with the constraint that each component contributes ≥1% to the total fit; (5) output timescales $\tau_1$–$\tau_4$ and amplitude-weighted effective timescale $\tau_\text{eff}$.
+```
  
 ```{figure} figures/figure_s3.png
 :label: supp-fig-3
 :align: center
 :alt: Population distribution of effective intrinsic timescales
-```
- 
+
 **Supplementary Figure 3: Population distribution of effective intrinsic timescales.** Histogram of $\tau_\text{eff}$ across all well-fitted neurons (log-scaled x-axis), revealing a broad, right-skewed distribution with a mode near 800 ms and a heavy tail extending beyond 1,000 ms.
+```
  
 ```{figure} figures/figure_s4.png
 :label: supp-fig-4
 :align: center
 :alt: Effective intrinsic timescale as a function of firing rate
-```
- 
+
 **Supplementary Figure 4: Effective intrinsic timescale as a function of firing rate.** Distribution of $\tau_\text{eff}$ across neurons grouped into firing rate bins (IQR shown as box height, median as horizontal line, log scale on both axes). Contrary to the expectation that high firing rates would trivially produce short timescales, no simple inverse relationship is observed: median $\tau_\text{eff}$ is lowest in the <1 Hz bin and rises across intermediate firing rates, with the highest median values in the 20–50 and >50 Hz bins. The broad IQR within each bin further indicates that firing rate is a poor predictor of $\tau_\text{eff}$ at the single-neuron level.
+```
  
 ```{figure} figures/figure_s5.png
 :label: supp-fig-5
 :align: center
 :alt: Distribution of the number of timescale components per neuron
-```
- 
+
 **Supplementary Figure 5: Distribution of the number of timescale components per neuron.** The majority of well-fitted neurons were best described by two-timescale models (60.4%), followed by one-timescale (25.7%) and three-timescale (13.8%) models, with only 0.1% requiring four timescales. The optimal number of components was selected using the Bayesian information criterion (BIC), with the constraint that each component contributed at least 1% to the overall autocorrelation shape.
+```
  
 ---
 
