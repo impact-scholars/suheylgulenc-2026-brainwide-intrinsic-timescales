@@ -111,6 +111,10 @@ where $k = 2M$ ($M$ amplitudes and $M$ time constants), $n$ is the number of lag
 **Within-mouse consistency.** For each mouse with neurons in at least four Beryl subdivisions ($n$ = 56), we computed the Spearman rank correlation between its per-subdivision median $\tau_\text{eff}$ and the population-level ordering, tested against zero via one-sample t-test.
  
 ---
+
+```{raw:typst}
+#pagebreak(weak: true)
+```
  
 ## Supplementary Figures
  
